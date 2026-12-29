@@ -2,7 +2,7 @@
 ## Локация
 - Белоостровская, 23
 ## Организатор
-- Анна Жегуло, [tg @bazzzuki](https://t.me/bazzzuki)
+- Михаил Попиков, [tg @exTrimEngineering](https://t.me/exTrimEngineering)
 - [Канал организатора telegram](https://t.me/thirdpin)
 ## Мероприятия
 ### 2025
